@@ -1,0 +1,23 @@
+{
+  "name": "pi-omlx",
+  "version": "0.1.0",
+  "description": "The models of oMLX servers in pi, with the thinking levels, context window, output limit, and inputs that each server reports",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "scripts": {
+    "test": "tsc --noEmit && node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "pi": {
+    "extensions": ["./extensions/omlx.ts"]
+  }
+}
